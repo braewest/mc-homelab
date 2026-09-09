@@ -1,0 +1,36 @@
+.dashboard {
+  display: flex;
+  min-height: 100svh;
+  background:
+    radial-gradient(
+      1200px 600px at 15% -10%,
+      color-mix(in srgb, var(--color-secondary) 18%, transparent),
+      transparent 60%
+    ),
+    var(--color-background);
+  color: var(--color-text);
+}
+
+.dashboard__main {
+  flex: 1 1 auto;
+  padding: 28px 32px;
+  min-width: 0;
+}
+
+.dashboard__content {
+  height: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--color-surface) 70%, transparent);
+  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.6);
+  padding: 32px;
+}
+
+.dashboard__content h1 {
+  font-size: 28px;
+}
+
+.dashboard__placeholder {
+  color: color-mix(in srgb, var(--color-text) 55%, transparent);
+  font-size: 15px;
+}
